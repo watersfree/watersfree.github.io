@@ -1,9 +1,14 @@
 ---
 layout: page
 title: 主页
+description: 清水尘曦个人博客：记录主动获取信息的 RSS 教程、NAS 与 RSSHub 自托管部署、AI 应用登录排错及 Windows/Chrome 实用工具实践。
 ---
 
-<img src="{{ site.url }}/static/img/page.jpg" alt="主题图" class="centered-image">
+<img src="{{ site.url }}/static/img/page.jpg" alt="清水尘曦主页主题图" class="centered-image">
+<div class="site-intro">
+  <h1>清水尘曦：工具实践、RSS 信息管理与排错笔记</h1>
+  <p>记录主动选择信息来源的方法、NAS 与效率工具实操，以及真实的排错过程与阅读思考。</p>
+</div>
 <div class="page page-index test">
   {% for post in site.posts -%}
   {%- capture post_year %}{{ post.date | date: "%Y" }}{% endcapture -%}

@@ -1,13 +1,23 @@
 {%- assign buildAt = site.time | date: "%Y%m%d%H%M%S" -%}
 
 <head>
-  {%- assign page_description = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 -%}
+  {%- if page.description and page.description != '' -%}
+    {%- assign page_description = page.description | strip_html | normalize_whitespace | truncate: 160 -%}
+  {%- elsif page.collection == 'posts' -%}
+    {%- assign content_without_h1 = page.content | split: '</h1>' | last -%}
+    {%- assign page_description = content_without_h1 | strip_html | normalize_whitespace | truncate: 150 -%}
+  {%- else -%}
+    {%- assign page_description = site.description | strip_html | normalize_whitespace | truncate: 160 -%}
+  {%- endif -%}
   {%- assign canonical_url = page.url | replace: 'index.html', '' | absolute_url -%}
-  <title>{{ page.title | escape }} - {{ site.title | escape }}</title>
+  <title>{% if page.seo_title %}{{ page.seo_title | escape }} - {{ site.title | escape }}{% elsif page.url == '/' %}{{ site.title | escape }} - 工具实践、RSS 信息管理与排错笔记{% else %}{{ page.title | escape }} - {{ site.title | escape }}{% endif %}</title>
   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
   <meta http-equiv="content-language" content="zh-CN" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="applicable-device" content="pc,mobile">
+  {%- if page.noindex %}
+  <meta name="robots" content="noindex, follow" />
+  {%- endif %}
   <meta name="google-site-verification" content="dKwTn32HkFbSAfeiVn70UQDoPLxwb3ibMs90Gr6XMBg" />
   <!--去Google Search Console网站输入域名替换 -->
   <meta name="msvalidate.01" content="DDF0247499303DFDB1AB3261B0EC0630" />

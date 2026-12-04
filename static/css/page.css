@@ -1,3 +1,23 @@
+.site-intro {
+	text-align: center;
+	margin: 14px 0 22px 0;
+	padding: 0 8px;
+}
+
+.site-intro h1 {
+	font-size: 20px;
+	font-weight: bold;
+	color: #3de1ad;
+	line-height: 1.5;
+	margin-bottom: 6px;
+}
+
+.site-intro p {
+	font-size: 14px;
+	color: #a6b4b8;
+	line-height: 1.6;
+}
+
 .list-post > h2 {
 	font-size: 16px;
 	font-weight: bold;
@@ -122,6 +142,10 @@
 }
 
 @media screen and (max-width: 560px) {
+	.site-intro h1 {
+		font-size: 18px;
+	}
+
 	.list-post > h2 {
 		padding:4px 0 2px 0;
 	}

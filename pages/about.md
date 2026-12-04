@@ -1,6 +1,8 @@
 ---
 layout: mypost
-title: About
+title: 关于本站
+seo_title: 关于清水尘曦：写作理念、阅读思考与联系方式
+description: 关于清水尘曦个人博客：分享以阅读、写作与输出为杠杆的思考方式、个人实践记录以及邮箱联系方式。
 hide_element: true
 ---
 # Don't think,to feel.

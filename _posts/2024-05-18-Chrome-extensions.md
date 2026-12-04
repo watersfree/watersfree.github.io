@@ -1,7 +1,9 @@
 ---
 layout: mypost
 title: Chrome拓展插件推荐
+seo_title: Chrome 浏览器高效率拓展插件推荐清单（去广告、剪藏与 RSS 嗅探）
 categories: [Chrome]
+description: 精选自用 Chrome 浏览器扩展插件推荐，覆盖 uBlock Origin 去广告、篡改猴油猴脚本、SingleFile 与 MarkDownload 网页剪藏、RSSHub Radar 订阅嗅探与双语阅读插件。
 toc: true
 ---
 

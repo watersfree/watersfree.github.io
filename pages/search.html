@@ -1,6 +1,8 @@
 ---
 layout: page
-title: search
+title: 站内搜索
+seo_title: 站内文章搜索：快速检索 RSS、AI 排错与工具教程
+description: 在清水尘曦博客中按关键词实时检索全部文章，快速定位 RSS 订阅教程、安卓 ChatGPT 登录排查、115 本地挂载与 N1 RSSHub 部署笔记。
 searchPage: true
 ---
 
@@ -8,7 +10,7 @@ searchPage: true
   <input id="search-input" type="text" placeholder="What to search?"></input>
   <h1>
     <span>搜索结果:</span>
-    <img src="{{site.baseurl}}/static/img/loading.svg">
+    <img src="{{site.baseurl}}/static/img/loading.svg" alt="搜索加载中">
   </h1>
   <ul class="list-search">
     {%- for post in site.posts  %}

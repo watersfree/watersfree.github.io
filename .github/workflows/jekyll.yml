@@ -46,3 +46,31 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Notify Bing IndexNow
+        continue-on-error: true
+        run: |
+          sleep 8
+          python3 - <<'PY'
+          import json, re, urllib.request
+          site = "https://watersfree.github.io"
+          key = "8c4f2a9e7b1d6053a9e24c7f1b8d3e60"
+          xml = urllib.request.urlopen(f"{site}/static/xml/sitemap.xml", timeout=15).read().decode("utf-8")
+          urls = re.findall(r"<loc>(https://watersfree\.github\.io[^<]*)</loc>", xml)
+          if not urls:
+              print("No sitemap URLs found, skipping IndexNow.")
+              raise SystemExit(0)
+          payload = json.dumps({
+              "host": "watersfree.github.io",
+              "key": key,
+              "keyLocation": f"{site}/{key}.txt",
+              "urlList": urls
+          }).encode("utf-8")
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=payload,
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST"
+          )
+          with urllib.request.urlopen(req, timeout=15) as resp:
+              print(f"IndexNow HTTP {resp.status}, submitted {len(urls)} URLs")
+          PY

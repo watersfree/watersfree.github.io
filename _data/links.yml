@@ -1,7 +1,7 @@
-- title: Google
-  url: https://www.google.com/
-  describe: GOOOOOOOOOOOGLE
+- title: MoreRSS
+  url: https://morerss.com/zh.php
+  describe: 精选中文独立博客与网站 RSS 源目录
 
-- title: Baidu
-  url: https://www.bing.com
-  describe: BIIIIIIIIIIIING
+- title: RSSHub 文档
+  url: https://docs.rsshub.app/zh/
+  describe: 开源 RSS 路由生态，万物皆可 RSS

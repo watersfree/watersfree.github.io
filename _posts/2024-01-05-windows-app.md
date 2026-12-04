@@ -1,7 +1,9 @@
 ---
 layout: mypost
 title: windows应用推荐
+seo_title: Windows 实用效率软件与应用推荐清单（浏览器、搜索、截图与下载）
 categories: [Windows]
+description: 个人长期自用的 Windows 效率应用与工具清单，涵盖星愿浏览器、Quicker、Ditto、Everything、Snipaste、IDM、PotPlayer、Eagle 与 Logseq 等场景软件。
 toc: true
 ---
 

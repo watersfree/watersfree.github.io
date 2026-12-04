@@ -2,8 +2,8 @@ encoding: utf-8
 
 # SEO相关信息
 title: 清水尘曦                               # 站的标题
-description: 沉淀思想                # 站的描述
-keywords: 博弈,     # 站的关键词，（ASCII）逗号分隔
+description: 沉淀思想，记录工具实践、RSS 信息管理、NAS 自托管、AI 应用排错与阅读思考的个人博客。 # 站的描述
+keywords: 博弈,RSS,AI,NAS,效率工具            # 站的关键词，（ASCII）逗号分隔
 author: 清水                            # 站的作者
 
 # 这些不要动
