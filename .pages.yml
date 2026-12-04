@@ -1,0 +1,92 @@
+media:
+  - name: post_images
+    label: 文章图片
+    input: static/img/posts
+    output: /static/img/posts
+    extensions: [png, jpg, jpeg, webp, gif, svg]
+
+content:
+  - name: posts
+    label: 博客文章
+    type: collection
+    path: _posts
+    format: yaml-frontmatter
+    filename: "{year}-{month}-{day}-{fields.slug}.md"
+    media: post_images
+    view:
+      fields: [title, categories, last_modified_at]
+    fields:
+      - name: layout
+        label: 布局
+        type: string
+        hidden: true
+        default: mypost
+      - name: title
+        label: 标题
+        type: string
+        required: true
+      - name: slug
+        label: 英文短链（用于文件名与URL）
+        type: string
+        required: true
+        description: 仅使用英文字母、数字和连字符，例如 N1-RSSHub
+      - name: categories
+        label: 分类标签
+        type: string
+        list: true
+      - name: description
+        label: SEO 摘要
+        type: text
+        description: 用于搜索结果展示的简短摘要（建议 60-140 字）
+      - name: last_modified_at
+        label: 最后更新日期
+        type: date
+      - name: toc
+        label: 显示悬浮目录
+        type: boolean
+        default: true
+      - name: body
+        label: 正文
+        type: rich-text
+        options:
+          media: post_images
+
+  - name: pages
+    label: 独立页面
+    type: collection
+    path: pages
+    exclude: [categories.html, search.html]
+    format: yaml-frontmatter
+    fields:
+      - name: layout
+        label: 布局
+        type: string
+        default: mypost
+      - name: title
+        label: 页面标题
+        type: string
+        required: true
+      - name: hide_element
+        label: 隐藏底部签名
+        type: boolean
+        default: true
+      - name: body
+        label: 正文
+        type: rich-text
+
+  - name: links
+    label: 友链配置
+    type: file
+    path: _data/links.yml
+    format: yaml
+    list: true
+    fields:
+      - name: title
+        label: 站点名称
+        type: string
+      - name: url
+        label: 网址
+        type: string
+      - name: describe
+        label: 简介
+        type: string

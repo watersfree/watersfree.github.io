@@ -9,29 +9,29 @@ toc: true
 
 安卓上ChatGPT突然登录不上了，我一开始以为是我的网络，切换不同IP地址，仍旧无法解决。通过互联网搜索和AI寻找解决方案，还是登录不上，即使是切换不同登录方式，正当我陷入无助时，小圈子给了我惊喜，终于找到了答案。以下是我遇到的问题，如果你也遇到类似问题，那么我的方法可供你参考。
 
-![1](https://thumbsnap.com/i/KmuAd3Dk.png)
+![1](/static/img/posts/ChatGPT-Android/KmuAd3Dk.png)
 
 - 谷歌账号登录方式，加载一会，自动退回登录界面。
 
-![2](https://thumbsnap.com/i/SA2QH73L.png)
+![2](/static/img/posts/ChatGPT-Android/SA2QH73L.png)
 
 - 账号登录，浏览器输入账号密码后，返回报错（设备的日期和时间设置正确并且互联网连接稳定）。
 
 ## 卸载play商店
 
-![image-20240722160836840](https://thumbsnap.com/i/mVZf7LUD.png)
+![image-20240722160836840](/static/img/posts/ChatGPT-Android/mVZf7LUD.png)
 
 卸载原来的play商店，这里最大的坑就是覆盖升级、降级、清除缓存、清除数据都无用，请确保一定要完全卸载了。
 
 ## 安装play商店
 
-![image-20240722161132144](https://thumbsnap.com/i/6jxhbELm.png)
+![image-20240722161132144](/static/img/posts/ChatGPT-Android/6jxhbELm.png)
 
 安装最新的play商店，搜索APKpure下载最新版play商店，或者直接用我提供的[蓝奏云](https://wwl.lanzn.com/b0hc6avwj)，密码:4rsj
 
 ## 安装ChatGPT
 
-![image-20240722161928858](https://thumbsnap.com/i/BicCRBuy.png)
+![image-20240722161928858](/static/img/posts/ChatGPT-Android/BicCRBuy.png)
 
 在play商店安装ChatGPT，未安装直接安装就可以了，已安装请先卸载再安装。
 
